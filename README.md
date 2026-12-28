@@ -1,212 +1,145 @@
-
-<!--
-  GITHUB PROFILE README
-  Username: gorantlamaneesha543
--->
-
-<div align="center">
-
-# Hi, I'm Maneesha! 👋
-
-### Computer Science & Engineering Student | Aspiring Software Developer
-
-Building practical software solutions with Python, Java, Kotlin and AI.
-
-<br/>
-
-<a href="https://github.com/gorantlamaneesha543">
-  <img src="https://img.shields.io/badge/GitHub-Gorantla%20Maneesha-181717?style=for-the-badge&logo=github" />
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:8A2BE2,100:00BFFF&height=220&section=header&text=Maneesha%20Gorantla&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Creative%20Thinker&descAlignY=58&descSize=17"/><a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Building+Ideas+into+Reality;Exploring+AI+%26+Web+Development;Learning+Something+New+Every+Day" alt="Typing SVG"/>
+</a><br/><a href="https://github.com/gorantlamaneesha543">
+<img src="https://img.shields.io/badge/GitHub-Maneesha-181717?style=for-the-badge&logo=github"/>
 </a>
 <a href="mailto:25495a0519@qiscet.edu.in">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a></div>---
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>✨ About Me
 
----
+Hi! I'm Maneesha Gorantla 👋
 
-## 👩‍💻 About Me
+I'm a developer passionate about technology, programming and creating meaningful applications.
 
-I'm **Gorantla Maneesha**, a Computer Science and Engineering undergraduate at **QIS College of Engineering and Technology**, passionate about software development, problem-solving and emerging technologies.
+I enjoy exploring different areas of software development, experimenting with new tools and transforming ideas into practical projects.
 
-I enjoy transforming ideas into practical applications and exploring how technology can solve real-world problems.
-
-- 🎓 B.Tech in Computer Science & Engineering (2028)
-- 💻 Interested in Software Development and Full-Stack Development
-- 🐍 Working with Python and Java
-- 🌐 Interested in Frontend and Backend Development
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 📱 Exploring Android Application Development
-- 🚀 Continuously learning, building and improving.
+- 💻 Exploring software and web development.
+- 🤖 Interested in Artificial Intelligence and Computer Vision.
+- 📱 Developing Android applications.
+- 🌱 Continuously learning and improving my skills.
+- 🚀 Interested in building technology that solves real-world problems.
 
 ---
 
-## 🛠️ Technical Skills
+💠 Tech Stack
 
-### Programming Languages
+<div align="center">Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,kotlin" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,kotlin&theme=dark"/>Frontend Development
 
-### Web Development
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>Backend, AI & Computer Vision
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
+<img src="https://skillicons.dev/icons?i=flask,opencv,docker&theme=dark"/>Tools & Platforms
 
-### Backend & Database
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark"/></div>---
 
-<p>
-<img src="https://skillicons.dev/icons?i=flask,sqlite" />
-</p>
+🚀 Featured Projects
 
-### Tools & Platforms
+<table>
+<tr>
+<td width="50%">🏥 MediLife – Health Copilot
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker" />
-</p>
+An AI-assisted medical record management and health information application.
 
-### Core Concepts
+Technologies
 
-- Data Structures and Algorithms
-- Database Management Systems
-- Object-Oriented Programming
-- Logical Reasoning
-- Problem Solving
+Python · Flask · SQLite · HTML · CSS · JavaScript
 
----
+- Medical record organisation
+- User authentication
+- AI-assisted information explanations
+- English and Telugu support
 
-## 🚀 Featured Projects
+<a href="https://github.com/gorantlamaneesha543/medilife-health-copilot">View Repository →</a>
 
-### 1. MediLife Health Copilot
+</td>
+<td width="50%">🚁 AI Drone Crowd Monitoring
 
-**AI-Powered Medical Record Management & Health Information Assistant**
+An AI-based crowd monitoring project focused on crowd density and early stampede-risk identification.
 
-A web-based application designed to organize medical documents and help users understand health information through AI-powered explanations.
+Technologies
 
-**Key Features**
-- User authentication and session management.
-- Medical document organization.
-- PDF text extraction and OCR.
-- AI-powered health information explanations.
-- English and Telugu language support.
-- SQLite-based data management.
+Python · YOLOv8 · OpenCV · Flask
 
-**Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript, OCR, Docker.
+- People detection and counting
+- Crowd density estimation
+- Zone-based monitoring
+- Risk analysis and alerts
 
-🔗 [View Repository](https://github.com/gorantlamaneesha543/medilife-health-copilot)
+Status: In development
 
----
+</td>
+</tr>
+<tr>
+<td width="50%">🛣️ GPS-Based Road Condition Survey
 
-### 2. Android Application Development – Case Study 2
+An intelligent road inspection project for detecting road damage and associating it with location information.
 
-A Kotlin-based Android Studio project developed as part of my application development practice.
+Technologies
 
-**Project Structure**
-- Android application module.
-- Backend module.
-- Gradle-based project configuration.
+Python · YOLO · OpenCV · Flask · Kotlin
 
-**Technologies:** Kotlin, Android Studio, Gradle.
+- Pothole detection
+- Road crack identification
+- GPS location information
+- Road damage reporting
 
-🔗 [View Repository](https://github.com/gorantlamaneesha543/3-1mod1case2)
+Status: In development
 
----
+</td>
+<td width="50%">📱 Android Kotlin Case Study
 
-### 3. AI-Based Drone Crowd Monitoring and Stampede Prevention
+Android application development through practical coursework.
 
-An academic project focused on applying computer vision to crowd monitoring and early identification of potentially unsafe crowd conditions.
+Technologies
 
-**Project Objectives**
-- People detection and counting.
-- Crowd density estimation.
-- Zone-based crowd monitoring.
-- Abnormal movement analysis.
-- Risk assessment and alert generation.
+Kotlin · Android Studio · Gradle
 
-**Technologies:** Python, YOLO, OpenCV, Flask.
+- Kotlin application development
+- Android project structure
+- Build configuration
 
----
+<a href="https://github.com/gorantlamaneesha543/3-1mod1case2">View Repository →</a>
 
-### 4. GPS-Based Road Condition Survey
+</td>
+</tr>
+</table>---
 
-An AI-assisted road inspection project focused on identifying road damage and associating detected locations with GPS information.
+📊 GitHub Analytics
 
-**Project Objectives**
-- Road damage identification.
-- Pothole and crack detection.
-- GPS-based location tracking.
-- Road condition reporting.
-- Severity-based inspection records.
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=gorantlamaneesha543&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00CFFF"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gorantlamaneesha543&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF"/><br/><img width="75%" src="https://streak-stats.demolab.com?user=gorantlamaneesha543&theme=tokyonight&hide_border=true&background=0D1117&ring=9B8CFF&fire=00CFFF&currStreakLabel=9B8CFF"/></div>---
 
-**Technologies:** Python, Computer Vision, AI, GPS, Flask.
+🌱 Currently Exploring
 
----
+<div align="center">Area| Focus
+🤖 AI & ML| Intelligent applications
+👁️ Computer Vision| Object detection and image processing
+🌐 Web Development| Building interactive applications
+📱 Android| Kotlin application development
+⚙️ Backend| APIs and database integration
 
-## 🏆 Achievements
+</div>---
 
-- 🥇 **byteXL ATS Resume Score:** 100/100
-- 💻 **byteXL Performance Score:** 1642
-- 📊 **Rank:** 256 in QIS
-- 🎓 **B.Tech CGPA:** 8.4
-- 📚 **Diploma Percentage:** 93.46%
+🏆 Achievements
 
----
+<div align="center"><img src="https://img.shields.io/badge/byteXL_ATS_Score-100%2F100-6C63FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Performance_Score-1642-00BFFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/QIS_Rank-256-8A2BE2?style=for-the-badge"/></div>---
 
-## 🎓 Education
+💜 Let's Connect
 
-| Qualification | Institution | Academic Result |
-|---|---|---|
-| B.Tech – CSE | QIS College of Engineering and Technology | 8.4 CGPA |
-| Diploma – ECE | Government Polytechnic for Women, Kadapa | 93.46% |
-| SSC | ZPHS School, Kocheruvu | 10.0 GPA |
+<div align="center">Thanks for visiting my profile!
 
----
-
-## 📈 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gorantlamaneesha543&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gorantlamaneesha543&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=gorantlamaneesha543&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-- Advanced Python Programming
-- Data Structures and Algorithms
-- Full-Stack Web Development
-- Artificial Intelligence and Machine Learning
-- Android Application Development
-- Software Engineering Practices
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
+If you're interested in technology, development or collaboration, let's connect.
 
 <a href="https://github.com/gorantlamaneesha543">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github"/>
+</a><a href="mailto:25495a0519@qiscet.edu.in">
+<img src="https://img.shields.io/badge/Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a><br/><br/>
 
-<a href="mailto:25495a0519@qiscet.edu.in">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+BUILD ✦ LEARN ✦ CREATE ✦ INNOVATE
 
-<br/><br/>
-
-**Thanks for visiting my profile!**
-
-*Learning • Building • Improving • Growing*
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:8A2BE2,100:6A5ACD&height=120&section=footer"/></div>
