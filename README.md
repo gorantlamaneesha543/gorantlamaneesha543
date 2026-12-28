@@ -9,7 +9,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>✨ About Me
 
-Hi! I'm Maneesha Gorantla 👋
+𝙃𝙄𝙄! 𝙄𝙖𝙢 𝙈𝙖𝙣𝙚𝙚𝙨𝙝𝙖 𝙂𝙤𝙧𝙖𝙣𝙩𝙡𝙖👋
 
 I'm a developer passionate about technology, programming and creating meaningful applications.
 
@@ -120,13 +120,6 @@ Kotlin · Android Studio · Gradle
 📱 Android| Kotlin application development
 ⚙️ Backend| APIs and database integration
 
-</div>---
-
-🏆 Achievements
-
-<div align="center"><img src="https://img.shields.io/badge/byteXL_ATS_Score-100%2F100-6C63FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Performance_Score-1642-00BFFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/QIS_Rank-256-8A2BE2?style=for-the-badge"/></div>---
 
 💜 Let's Connect
 
